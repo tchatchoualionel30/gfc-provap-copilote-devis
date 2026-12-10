@@ -1,0 +1,11 @@
+{
+  "jeu": "Lignes synthétiques annotées. Aucun gain humain mesuré.",
+  "moteur": "Local, hors API de modèles",
+  "cas": 80,
+  "exacts_sku_unites_statut": 77,
+  "revues_attendues": 16,
+  "revues_detectees": 16,
+  "erreurs_critiques": 0,
+  "lignes_pretes_envoyees_en_revue": 3,
+  "temps_median_moteur_ms": 0.702
+}

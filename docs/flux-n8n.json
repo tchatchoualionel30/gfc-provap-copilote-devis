@@ -1,0 +1,42 @@
+{
+  "name": "Devis B2B - pré-analyse locale",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "devis-b2b",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "8a63e6f4-4d05-4d0f-94e3-48e8a11ab053",
+      "name": "Demande reçue",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 260],
+      "webhookId": "ffd9b423-8149-450d-b87c-fff814883eed"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8017/analyse",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {"timeout": 5000}
+      },
+      "id": "14120254-c3bb-497e-8a77-ef3d0ed31e67",
+      "name": "Pré-analyser la demande",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 260]
+    }
+  ],
+  "connections": {
+    "Demande reçue": {
+      "main": [[{"node": "Pré-analyser la demande", "type": "main", "index": 0}]]
+    }
+  },
+  "active": false,
+  "settings": {"executionOrder": "v1"},
+  "pinData": {}
+}

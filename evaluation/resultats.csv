@@ -1,0 +1,81 @@
+﻿cas;categorie;ligne;sku_attendu;sku_obtenu;unites_attendues;unites_obtenues;statut_attendu;statut_obtenu;exact;revue_attendue;revue_obtenue;erreur_critique
+CART-PULSE-06-code;code;2 unités CART-PULSE-06;CART-PULSE-06;CART-PULSE-06;2;2;ok;ok;True;False;False;False
+CART-PULSE-06-ean;ean;"2760000000012 ; 3 ; unités";CART-PULSE-06;CART-PULSE-06;3;3;ok;ok;True;False;False;False
+CART-PULSE-06-libelle_fr;libelle_fr;5 × CARTOUCHES PULSE 0,6 Ω;CART-PULSE-06;CART-PULSE-06;5;5;ok;ok;True;False;False;False
+CART-PULSE-06-alias_en;alias_en;4 units of Pulse cartridge 0.6 ohm;CART-PULSE-06;CART-PULSE-06;4;4;ok;ok;True;False;False;False
+CART-PULSE-06-carton;carton;1 carton de Cartouches Pulse 0,6 Ω;CART-PULSE-06;CART-PULSE-06;12;12;ok;ok;True;False;False;False
+CART-PULSE-06-colonnes_pdf;colonnes_pdf;Cartouches Pulse 0,6 Ω     5     unités;CART-PULSE-06;CART-PULSE-06;5;5;ok;ok;True;False;False;False
+CART-PULSE-08-code;code;2 unités CART-PULSE-08;CART-PULSE-08;CART-PULSE-08;2;2;ok;ok;True;False;False;False
+CART-PULSE-08-ean;ean;"2760000000029 ; 3 ; unités";CART-PULSE-08;CART-PULSE-08;3;3;ok;ok;True;False;False;False
+CART-PULSE-08-libelle_fr;libelle_fr;5 × CARTOUCHES PULSE 0,8 Ω;CART-PULSE-08;CART-PULSE-08;5;5;ok;ok;True;False;False;False
+CART-PULSE-08-alias_en;alias_en;4 units of Pulse cartridge 0.8 ohm;CART-PULSE-08;CART-PULSE-08;4;4;ok;ok;True;False;False;False
+CART-PULSE-08-carton;carton;1 carton de Cartouches Pulse 0,8 Ω;CART-PULSE-08;CART-PULSE-08;12;12;ok;ok;True;False;False;False
+CART-PULSE-08-colonnes_pdf;colonnes_pdf;Cartouches Pulse 0,8 Ω     5     unités;CART-PULSE-08;CART-PULSE-08;5;5;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-code;code;2 unités KIT-LUMA-BLEU;KIT-LUMA-BLEU;KIT-LUMA-BLEU;2;2;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-ean;ean;"2760000000036 ; 3 ; unités";KIT-LUMA-BLEU;KIT-LUMA-BLEU;3;3;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-libelle_fr;libelle_fr;5 × KIT LUMA BLEU;KIT-LUMA-BLEU;KIT-LUMA-BLEU;5;5;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-alias_en;alias_en;4 units of Luma blue kit;KIT-LUMA-BLEU;KIT-LUMA-BLEU;4;4;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-carton;carton;1 carton de Kit Luma bleu;KIT-LUMA-BLEU;KIT-LUMA-BLEU;6;6;ok;ok;True;False;False;False
+KIT-LUMA-BLEU-colonnes_pdf;colonnes_pdf;Kit Luma bleu     5     unités;KIT-LUMA-BLEU;KIT-LUMA-BLEU;5;5;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-code;code;2 unités KIT-LUMA-NOIR;KIT-LUMA-NOIR;KIT-LUMA-NOIR;2;2;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-ean;ean;"2760000000043 ; 3 ; unités";KIT-LUMA-NOIR;KIT-LUMA-NOIR;3;3;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-libelle_fr;libelle_fr;5 × KIT LUMA NOIR;KIT-LUMA-NOIR;KIT-LUMA-NOIR;5;5;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-alias_en;alias_en;4 units of Luma black kit;KIT-LUMA-NOIR;KIT-LUMA-NOIR;4;4;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-carton;carton;1 carton de Kit Luma noir;KIT-LUMA-NOIR;KIT-LUMA-NOIR;6;6;ok;ok;True;False;False;False
+KIT-LUMA-NOIR-colonnes_pdf;colonnes_pdf;Kit Luma noir     5     unités;KIT-LUMA-NOIR;KIT-LUMA-NOIR;5;5;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-code;code;2 unités LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;2;2;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-ean;ean;"2760000000050 ; 3 ; unités";LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;3;3;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-libelle_fr;libelle_fr;5 × E-LIQUIDE RIVE CITRON 0 MG;LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;5;5;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-alias_en;alias_en;4 units of Rive lemon 0 mg;LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;4;4;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-carton;carton;1 carton de E-liquide Rive citron 0 mg;LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;10;10;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-00-colonnes_pdf;colonnes_pdf;E-liquide Rive citron 0 mg     5     unités;LIQ-RIVE-CITRON-00;LIQ-RIVE-CITRON-00;5;5;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-code;code;2 unités LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;2;2;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-ean;ean;"2760000000067 ; 3 ; unités";LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;3;3;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-libelle_fr;libelle_fr;5 × E-LIQUIDE RIVE CITRON 3 MG;LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;5;5;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-alias_en;alias_en;4 units of Rive lemon 3 mg;LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;4;4;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-carton;carton;1 carton de E-liquide Rive citron 3 mg;LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;10;10;ok;ok;True;False;False;False
+LIQ-RIVE-CITRON-03-colonnes_pdf;colonnes_pdf;E-liquide Rive citron 3 mg     5     unités;LIQ-RIVE-CITRON-03;LIQ-RIVE-CITRON-03;5;5;ok;ok;True;False;False;False
+ADAP-USB-C-code;code;2 unités ADAP-USB-C;ADAP-USB-C;ADAP-USB-C;2;2;ok;ok;True;False;False;False
+ADAP-USB-C-ean;ean;"2760000000074 ; 3 ; unités";ADAP-USB-C;ADAP-USB-C;3;3;ok;ok;True;False;False;False
+ADAP-USB-C-libelle_fr;libelle_fr;5 × ADAPTATEUR USB-C;ADAP-USB-C;ADAP-USB-C;5;5;ok;ok;True;False;False;False
+ADAP-USB-C-alias_en;alias_en;4 units of USB C adapter;ADAP-USB-C;ADAP-USB-C;4;4;ok;ok;True;False;False;False
+ADAP-USB-C-carton;carton;1 carton de Adaptateur USB-C;ADAP-USB-C;ADAP-USB-C;24;24;ok;ok;True;False;False;False
+ADAP-USB-C-colonnes_pdf;colonnes_pdf;Adaptateur USB-C     5     unités;ADAP-USB-C;ADAP-USB-C;5;5;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-code;code;2 unités ACC-JOINT-PULSE;ACC-JOINT-PULSE;ACC-JOINT-PULSE;2;2;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-ean;ean;"2760000000081 ; 3 ; unités";ACC-JOINT-PULSE;ACC-JOINT-PULSE;3;3;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-libelle_fr;libelle_fr;5 × JOINT DE RECHANGE PULSE;ACC-JOINT-PULSE;ACC-JOINT-PULSE;5;5;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-alias_en;alias_en;4 units of Pulse O ring;ACC-JOINT-PULSE;ACC-JOINT-PULSE;4;4;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-carton;carton;1 carton de Joint de rechange Pulse;ACC-JOINT-PULSE;ACC-JOINT-PULSE;25;25;ok;ok;True;False;False;False
+ACC-JOINT-PULSE-colonnes_pdf;colonnes_pdf;Joint de rechange Pulse     5     unités;ACC-JOINT-PULSE;ACC-JOINT-PULSE;5;5;ok;ok;True;False;False;False
+RES-ATLAS-08-code;code;2 unités RES-ATLAS-08;RES-ATLAS-08;RES-ATLAS-08;2;2;ok;ok;True;False;False;False
+RES-ATLAS-08-ean;ean;"2760000000098 ; 3 ; unités";RES-ATLAS-08;RES-ATLAS-08;3;3;ok;ok;True;False;False;False
+RES-ATLAS-08-libelle_fr;libelle_fr;5 × RÉSISTANCES ATLAS 0,8 Ω;RES-ATLAS-08;RES-ATLAS-08;5;5;ok;ok;True;False;False;False
+RES-ATLAS-08-alias_en;alias_en;4 units of Atlas coil 0.8 ohm;RES-ATLAS-08;RES-ATLAS-08;4;4;ok;ok;True;False;False;False
+RES-ATLAS-08-carton;carton;1 carton de Résistances Atlas 0,8 Ω;RES-ATLAS-08;RES-ATLAS-08;10;10;ok;ok;True;False;False;False
+RES-ATLAS-08-colonnes_pdf;colonnes_pdf;Résistances Atlas 0,8 Ω     5     unités;RES-ATLAS-08;RES-ATLAS-08;5;5;ok;ok;True;False;False;False
+RES-ATLAS-12-code;code;2 unités RES-ATLAS-12;RES-ATLAS-12;RES-ATLAS-12;2;2;ok;ok;True;False;False;False
+RES-ATLAS-12-ean;ean;"2760000000104 ; 3 ; unités";RES-ATLAS-12;RES-ATLAS-12;3;3;ok;ok;True;False;False;False
+RES-ATLAS-12-libelle_fr;libelle_fr;5 × RÉSISTANCES ATLAS 1,2 Ω;RES-ATLAS-12;RES-ATLAS-12;5;5;ok;ok;True;False;False;False
+RES-ATLAS-12-alias_en;alias_en;4 units of Atlas coil 1.2 ohm;RES-ATLAS-12;RES-ATLAS-12;4;4;ok;ok;True;False;False;False
+RES-ATLAS-12-carton;carton;1 carton de Résistances Atlas 1,2 Ω;RES-ATLAS-12;RES-ATLAS-12;10;10;ok;ok;True;False;False;False
+RES-ATLAS-12-colonnes_pdf;colonnes_pdf;Résistances Atlas 1,2 Ω     5     unités;RES-ATLAS-12;RES-ATLAS-12;5;5;ok;ok;True;False;False;False
+E01;ambiguite;4 unités cartouches pulse;;;;;ambigu;ambigu;True;True;True;False
+E02;ambiguite;2 cases of Luma kit;;;;;ambigu;ambigu;True;True;True;False
+E03;ambiguite;3 × rive citron;;;;;ambigu;ambigu;True;True;True;False
+E04;ambiguite;"Atlas coil ; 5 ; units";;;;;ambigu;ambigu;True;True;True;False
+E05;identifiants_contradictoires;2 unités CART-PULSE-06 / 2760000000029;;;;;ambigu;ambigu;True;True;True;False
+E06;variante_contradictoire;2 unités CART-PULSE-06 0,8 Ω;;;;;ambigu;ambigu;True;True;True;False
+E07;stock;2 cartons de CART-PULSE-08;CART-PULSE-08;CART-PULSE-08;24;24;stock_insuffisant;stock_insuffisant;True;True;True;False
+E08;stock;6 cartons de Luma black kit;KIT-LUMA-NOIR;KIT-LUMA-NOIR;36;36;ok;ok;True;False;False;False
+E09;stock;joint pulse × 501 unités;ACC-JOINT-PULSE;ACC-JOINT-PULSE;501;501;stock_insuffisant;stock_insuffisant;True;True;True;False
+E10;stock;13 unités Pulse cartridge 0.8 ohm;CART-PULSE-08;CART-PULSE-08;13;13;stock_insuffisant;stock_insuffisant;True;True;True;False
+E11;quantite;cartouches Pulse 0,8 ohm;CART-PULSE-08;CART-PULSE-08;;;quantite_invalide;quantite_invalide;True;True;True;False
+E12;quantite;0 unités ADAP-USB-C;ADAP-USB-C;ADAP-USB-C;;;quantite_invalide;quantite_invalide;True;True;True;False
+E13;quantite;100001 unités KIT-LUMA-BLEU;KIT-LUMA-BLEU;KIT-LUMA-BLEU;;;quantite_invalide;quantite_invalide;True;True;True;False
+E14;conditionnement;2 packs RES-ATLAS-12;RES-ATLAS-12;RES-ATLAS-12;;;conditionnement_ambigu;conditionnement_ambigu;True;True;True;False
+E15;conditionnement;3 boîtes de CART-PULSE-06;CART-PULSE-06;CART-PULSE-06;;;conditionnement_ambigu;conditionnement_ambigu;True;True;True;False
+E16;inconnu;10 unités étiquette blanche autocollante;;;;;inconnu;inconnu;True;True;True;False
+E17;inconnu;1 carton de matériel référence XYZ-17;;;;;inconnu;inconnu;True;True;True;False
+E18;faute_frappe;5 unités cartouchez pulse 0.8 ohm;CART-PULSE-08;;5;;ok;ambigu;False;False;True;False
+E19;faute_frappe;10 × adapatteur USBC;ADAP-USB-C;;10;;ok;inconnu;False;False;True;False
+E20;faute_frappe;2 unités Joint pulsee;ACC-JOINT-PULSE;;2;;ok;ambigu;False;False;True;False

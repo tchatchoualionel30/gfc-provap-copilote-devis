@@ -1,0 +1,11 @@
+sku;ean;label;variant;carton_units;price_cents;stock;aliases
+CART-PULSE-06;2760000000012;Cartouches Pulse 0,6 Ω;0,6 Ω;12;420;96;cartouches pulse|pod pulse|pulse cartridge|pulse 0.6
+CART-PULSE-08;2760000000029;Cartouches Pulse 0,8 Ω;0,8 Ω;12;420;12;cartouches pulse|pod pulse|pulse cartridge|pulse 0.8
+KIT-LUMA-BLEU;2760000000036;Kit Luma bleu;bleu;6;1850;80;kit luma|luma blue|pack luma|luma blue kit
+KIT-LUMA-NOIR;2760000000043;Kit Luma noir;noir;6;1850;74;kit luma|luma black|pack luma|luma black kit
+LIQ-RIVE-CITRON-00;2760000000050;E-liquide Rive citron 0 mg;0 mg;10;250;300;rive citron|rive lemon|liquide citron rive|rive citron zero
+LIQ-RIVE-CITRON-03;2760000000067;E-liquide Rive citron 3 mg;3 mg;10;270;260;rive citron|rive lemon|liquide citron rive|rive citron trois
+ADAP-USB-C;2760000000074;Adaptateur USB-C;;24;390;500;chargeur usb c|usb c adapter|adaptateur type c|usb-c
+ACC-JOINT-PULSE;2760000000081;Joint de rechange Pulse;;25;70;500;joint pulse|pulse o ring|joint de remplacement pulse
+RES-ATLAS-08;2760000000098;Résistances Atlas 0,8 Ω;0,8 Ω;10;390;90;resistances atlas|atlas coil|atlas 0.8
+RES-ATLAS-12;2760000000104;Résistances Atlas 1,2 Ω;1,2 Ω;10;395;120;resistances atlas|atlas coil|atlas 1.2

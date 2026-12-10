@@ -1,0 +1,9 @@
+Client : Comptoir Démo Est
+Référence : BC-2401
+Langue : FR
+
+Bonjour,
+Merci de nous proposer un devis pour ces articles :
+2 cartons de cartouches Pulse 0,8 Ω
+6 unités ADAP-USB-C
+Bien cordialement,
